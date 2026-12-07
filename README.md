@@ -43,7 +43,7 @@ Personal configuration files for shell, editors, git, and programming environmen
 - hold `caps_lock` → `Hyper` (`<ctrl-cmd-option>`, `Shift` is reserved for uppercase bindings)
 - `<Hyper-h>` = `←` (left arrow, and `j`, `k`, `l` for up, down, right)
 
-### [Hammerspoon](http://www.hammerspoon.org)
+### [Hammerspoon 2](http://www.hammerspoon.org)
 > Inspired by [awesome-hammerspoon](https://github.com/ashfinal/awesome-hammerspoon)
 - `<Hyper-w>`: window management
 - `<Hyper-s>`: system control
