@@ -1,8 +1,7 @@
 {
-  "name": "hammerspoon2",
+  "name": "Hammerspoon2 configuration",
   "version": "1.0.0",
   "description": "Hammerspoon 2 configuration written in TypeScript",
-  "main": "init.js",
   "scripts": {
     "build": "tsc",
     "watch": "tsc --watch",
