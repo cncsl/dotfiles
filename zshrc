@@ -132,11 +132,11 @@ export LANG=en_US.UTF-8
 export EDITOR='nvim'
 
 #---------- Homebrew ----------
-eval "$(brew shellenv)"
 export HOMEBREW_BREW_GIT_REMOTE="https://mirrors.ustc.edu.cn/brew.git" 
 export HOMEBREW_BOTTLE_DOMAIN="https://mirrors.ustc.edu.cn/homebrew-bottles"
 export HOMEBREW_CORE_GIT_REMOTE="https://mirrors.ustc.edu.cn/homebrew-core.git"
 export HOMEBREW_API_DOMAIN="https://mirrors.ustc.edu.cn/homebrew-bottles/api"
+eval "$(brew shellenv)"
 
 #---------- fzf ----------
 export FZF_DEFAULT_OPTS=" --highlight-line \
