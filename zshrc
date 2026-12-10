@@ -212,6 +212,11 @@ else
   echo "Flutter is not installed yet"
 fi
 
+
+#---------- rustup ----------
+export PATH="$(brew --prefix rustup)/bin:$PATH"
+
+
 # 工作
 if [ -e "$WORKSPACE_VOLUMES/work/config/zshrc_work" ]; then
   source "$WORKSPACE_VOLUMES/work/config/zshrc_work"
