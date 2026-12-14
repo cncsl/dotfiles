@@ -76,6 +76,6 @@ export function init(config: Config): void {
   );
 
   hs.hotkey.bind(config.hyper, config.modes.window_mgr, () => {
-    modal.activate(MODE, { label: "窗口管理", showCheatsheet: true });
+    modal.activate(MODE, { label: "窗口管理", showCheatsheet: false });
   });
 }
