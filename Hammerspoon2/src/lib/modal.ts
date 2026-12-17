@@ -360,15 +360,17 @@ function getModal(modalId?: string): ModalEntry {
  * @param modalId the modal identifier to bind the key in.
  * @param keyBinding the key, modifiers and description to bind.
  * @param pressed Callback invoked when the key is pressed.
+ * @param released Optional callback invoked when the key is released.
  */
 export function bind(
   modalId: string,
   keyBinding: KeyBinding,
   pressed: () => void,
+  released?: () => void,
 ): void {
   const modal = getModal(modalId);
   const { modifiers, key, description } = keyBinding;
-  modal.instance.bind([...modifiers], key, pressed);
+  modal.instance.bind([...modifiers], key, pressed, released ?? null);
   modal.bindings.push({
     modifiers: [...modifiers],
     key,
