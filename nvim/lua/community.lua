@@ -17,7 +17,7 @@ return {
 
   { import = "astrocommunity.editing-support.conform-nvim" },
 
-  --comment
+  --comment (ts short for treesitter, not typescript)
   { import = "astrocommunity.comment.ts-comments-nvim" },
   -- pack
   { import = "astrocommunity.pack.json" },
