@@ -43,8 +43,8 @@ nmap gy <Action>(GotoTypeDeclaration)
 nmap gri <Action>(GotoImplementation)
 nmap grr <Action>(FindUsages)
 nmap <leader>lR <Action>(FindUsages)
-nmap [d <Action>(GotoPreviousError)
-nmap ]d <Action>(GotoNextError)
+nmap [e <Action>(GotoPreviousError)
+nmap ]e <Action>(GotoNextError)
 
 "" editing
 nmap <leader>/ <Action>(CommentByLineComment)
